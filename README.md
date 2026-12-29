@@ -1,2 +1,2 @@
 # vahy_application
-un application de projet a garder un mot de pass
+un application de protéger les mot de pass
